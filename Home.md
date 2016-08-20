@@ -1,1 +1,13 @@
 Welcome to the bio-reads wiki!
+
+Some other Wikis I write in:
+
+- [spin.systems](http://spin.systems) `::`
+  - [optics](https://github.com/spin-systems/optics)
+  - [vision-reads](https://github.com/spin-systems/vision-reads)
+  - [statistical-reads](https://github.com/spin-systems/statistical-reads)
+  - [optogenetics-reads](https://github.com/spin-systems/optogenetics-reads)
+
+- [lmmx](https://github.com/lmmx?tab=repositories)
+  - [bionotes](https://github.com/lmmx/bionotes)
+  - [copermut](https://github.com/lmmx/copermut) ⇒ [permut.co](http://permut.co)
