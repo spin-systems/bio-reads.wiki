@@ -9,5 +9,6 @@ Some other Wikis I write in:
   - [optogenetics-reads](https://github.com/spin-systems/optogenetics-reads)
 
 - [lmmx](https://github.com/lmmx?tab=repositories)
-  - [bionotes](https://github.com/lmmx/bionotes)
+  - [bionotes](https://github.com/lmmx/bionotes) (to be renamed: more resources etc than notes)
   - [copermut](https://github.com/lmmx/copermut) ⇒ [permut.co](http://permut.co)
+  - [exopore](https://github.com/lmmx/exopore/wiki) (more unstructured)
