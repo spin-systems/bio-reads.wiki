@@ -42,5 +42,20 @@ BMC Bioinformatics, 2010
 
 See: [Waters and Storz (2009) Regulatory RNAs in Bacteria](http://www.ncbi.nlm.nih.gov/pubmed/19239884)
 
-
 - SNPs and INDELs significant and validated
+
+- - KO confirmed role of reg. RNAs in virulence as well as naturally occuring mutation &gt; These well characterised regulatory elements are clearly expected to be under strong [selective constraint](http://bmcgenomics.biomedcentral.com/articles/10.1186/1471-2164-14-495), but to what extent are these examples typical with respect to IGRs in general? If such functional sites are rare a presumption that the great bulk of IGR sequence is neutrally evolving  and functionless is sustainable - ...typical features of genome reduction such as high genomic AT content, gene loss, and pseudogenisation… reflect inefficient selection (or equivalently a high rate of genetic drift) resulting from intracellular lifestyles and small effective population sizes 
+    -  Neutral intergenic sites in endosymbiont genomes are therefore expected to be rapidly degraded and deleted 
+
+    -  retention of IGR sequences in this species suggests they’re functional 
+
+    - no broad quantitative estimates of the commonality of selective constraint operating on IGRs 
+“Here we use two independent approaches to address these questions, one based on the established logic of site frequency spectra (the Proportion of Singleton Mutations; PSM), and the other a modification of dN/dS (dI/dS; where dI is the number of intergenic SNPs per intergenic site)” 
+    - according to [nearly neutral theory](https://en.wikipedia.org/wiki/Nearly_neutral_theory_of_molecular_evolution), deleterious mutations can persist for a while (determined by the selectioncoefficient and the effective population size) 
+    - Weak effects are lost (unless small population) so difference can be a measure of evolutionary distance except: 
+    - Unlikely dS is a perfect neutral benchmark 
+    - Synonymous mutations are under [translational selection](http://www.ncbi.nlm.nih.gov/pmc/articles/PMC4100034/) 
+    - Confirm results of [Muto and Osawa](http://www.ncbi.nlm.nih.gov/pubmed/3467347) (“showed that fourfold degenerate sites exhibit the widest range of GC content, whereas non­degenerate second codon positions exhibit the narrowest range; this can be explained byconstraint on non­synonymous mutations at second codon positions”) 
+    - ...p.9
+
+{`TODO:finish`}
